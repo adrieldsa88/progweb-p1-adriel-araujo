@@ -1,6 +1,6 @@
 # Modelagem — Projeto 1
 
-**Aluno(a):** Seu Nome Completo  
+**Aluno(a):** Adriel da Silva Araújo  
 **Domínio:** Gerenciamento de uma oficina de motos
 
 ## 1. O domínio
